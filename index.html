@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Règles Jeux Soirée des Parents 2026</title>
+    <style>
+      :root {
+        --pirate-dark: #2c1810;
+        --pirate-brown: #6b4423;
+        --pirate-gold: #d4af37;
+        --pirate-cream: #f5e6d3;
+        --pirate-red: #8b0000;
+        --pirate-blue: #1a3a52;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Arial", sans-serif;
+        background: linear-gradient(
+          135deg,
+          var(--pirate-blue) 0%,
+          var(--pirate-dark) 100%
+        );
+        color: var(--pirate-cream);
+        min-height: 100vh;
+        padding: 10px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        background: rgba(44, 24, 16, 0.95);
+        border-radius: 15px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(
+          90deg,
+          var(--pirate-brown),
+          var(--pirate-red)
+        );
+        padding: 20px;
+        text-align: center;
+        border-bottom: 3px solid var(--pirate-gold);
+      }
+
+      .header h1 {
+        color: var(--pirate-gold);
+        font-size: 28px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        margin-bottom: 5px;
+      }
+
+      .header p {
+        color: var(--pirate-cream);
+        font-size: 14px;
+        font-style: italic;
+      }
+
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        background: var(--pirate-dark);
+        border-bottom: 2px solid var(--pirate-gold);
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .tab {
+        flex: 1 1 auto;
+        min-width: 120px;
+        padding: 15px 10px;
+        background: var(--pirate-brown);
+        border: none;
+        border-right: 1px solid var(--pirate-dark);
+        color: var(--pirate-cream);
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        white-space: nowrap;
+        text-align: center;
+      }
+
+      .tab:hover {
+        background: var(--pirate-red);
+        color: var(--pirate-gold);
+      }
+
+      .tab.active {
+        background: var(--pirate-gold);
+        color: var(--pirate-dark);
+        border-bottom: 3px solid var(--pirate-red);
+      }
+
+      .content {
+        padding: 20px;
+      }
+
+      .tab-content {
+        display: none;
+        animation: fadeIn 0.5s;
+      }
+
+      .tab-content.active {
+        display: block;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      h2 {
+        color: var(--pirate-gold);
+        font-size: 32px;
+        margin-bottom: 20px;
+        text-align: center;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      }
+
+      h3 {
+        color: var(--pirate-gold);
+        font-size: 20px;
+        margin: 20px 0 10px 0;
+      }
+
+      .mission-title {
+        font-size: 48px;
+        font-weight: bold;
+        color: var(--pirate-gold);
+        text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+        margin: 30px 0;
+      }
+
+      .mission-text {
+        font-size: 36px;
+        font-weight: bold;
+        line-height: 1.5;
+        margin: 20px 0;
+      }
+
+      p {
+        line-height: 1.8;
+        margin-bottom: 15px;
+        font-size: 16px;
+      }
+
+      .section-title {
+        background: var(--pirate-brown);
+        padding: 10px 15px;
+        border-left: 4px solid var(--pirate-gold);
+        margin: 20px 0 10px 0;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      ul,
+      ol {
+        margin-left: 30px;
+        margin-bottom: 15px;
+      }
+
+      li {
+        margin-bottom: 10px;
+        line-height: 1.6;
+      }
+
+      strong {
+        color: var(--pirate-gold);
+      }
+
+      .image-container {
+        text-align: center;
+        margin: 20px 0;
+      }
+
+      .image-container img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+      }
+
+      .highlight {
+        background: rgba(212, 175, 55, 0.2);
+        padding: 15px;
+        border-radius: 8px;
+        border-left: 4px solid var(--pirate-gold);
+        margin: 15px 0;
+      }
+
+      .center-text {
+        text-align: center;
+      }
+
+      .arrow {
+        color: var(--pirate-gold);
+        font-size: 18px;
+      }
+
+      /* Mobile Responsive */
+      @media (max-width: 768px) {
+        body {
+          padding: 5px;
+        }
+
+        .header h1 {
+          font-size: 22px;
+        }
+
+        .header p {
+          font-size: 12px;
+        }
+
+        .tabs {
+          flex-direction: column;
+        }
+
+        .tab {
+          min-width: 100%;
+          border-right: none;
+          border-bottom: 1px solid var(--pirate-dark);
+        }
+
+        .content {
+          padding: 15px;
+        }
+
+        h2 {
+          font-size: 24px;
+        }
+
+        .mission-title {
+          font-size: 32px;
+        }
+
+        .mission-text {
+          font-size: 24px;
+        }
+
+        p {
+          font-size: 15px;
+        }
+
+        .section-title {
+          font-size: 16px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .header h1 {
+          font-size: 18px;
+        }
+
+        .mission-title {
+          font-size: 24px;
+        }
+
+        .mission-text {
+          font-size: 18px;
+        }
+
+        h2 {
+          font-size: 20px;
+        }
+
+        h3 {
+          font-size: 18px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+      }
+
+      /* Table Styles */
+      .table-container {
+        overflow-x: auto;
+        margin: 20px 0;
+        border-radius: 10px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: rgba(107, 68, 35, 0.3);
+        min-width: 800px;
+      }
+
+      thead {
+        background: var(--pirate-gold);
+        color: var(--pirate-dark);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      th {
+        padding: 15px 10px;
+        text-align: center;
+        font-weight: bold;
+        font-size: 16px;
+        border: 2px solid var(--pirate-dark);
+      }
+
+      td {
+        padding: 12px 10px;
+        text-align: center;
+        border: 1px solid rgba(212, 175, 55, 0.3);
+        font-size: 14px;
+        color: var(--pirate-cream);
+      }
+
+      tbody tr:nth-child(odd) {
+        background: rgba(107, 68, 35, 0.4);
+      }
+
+      tbody tr:nth-child(even) {
+        background: rgba(107, 68, 35, 0.2);
+      }
+
+      tbody tr:hover {
+        background: rgba(212, 175, 55, 0.2);
+        transform: scale(1.01);
+        transition: all 0.2s ease;
+      }
+
+      td:first-child {
+        font-weight: bold;
+        text-align: left;
+        background: rgba(107, 68, 35, 0.6);
+        color: var(--pirate-gold);
+      }
+
+      @media (max-width: 768px) {
+        th,
+        td {
+          padding: 10px 8px;
+          font-size: 13px;
+        }
+
+        th {
+          font-size: 14px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        th,
+        td {
+          padding: 8px 5px;
+          font-size: 11px;
+        }
+
+        th {
+          font-size: 12px;
+        }
+
+        table {
+          min-width: 700px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>⚓ Règles des Jeux - Soirée des Parents 2026 ⚓</h1>
+        <p>Embarquez pour une aventure de pirates !</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" onclick="openTab(event, 'mission')">
+          🏴‍☠️ Mission
+        </button>
+        <button class="tab" onclick="openTab(event, 'ordre')">
+          📋 Ordre de Passage
+        </button>
+        <button class="tab" onclick="openTab(event, 'gobe-rhum')">
+          🍺 Gobe Rhum
+        </button>
+        <button class="tab" onclick="openTab(event, 'jarres')">
+          🫙 Jarres
+        </button>
+        <button class="tab" onclick="openTab(event, 'duel')">🔫 Duel</button>
+        <button class="tab" onclick="openTab(event, 'equilibre')">
+          ⚖️ Équilibre
+        </button>
+        <button class="tab" onclick="openTab(event, 'planche')">
+          🪵 Planche
+        </button>
+        <button class="tab" onclick="openTab(event, 'cave')">🍾 Cave</button>
+        <button class="tab" onclick="openTab(event, 'code')">🔐 Code</button>
+        <button class="tab" onclick="openTab(event, 'enigme')">
+          🧩 Énigme
+        </button>
+      </div>
+
+      <div class="content">
+        <!-- Mission -->
+        <div id="mission" class="tab-content active">
+          <h2>Mission</h2>
+          <p class="mission-title center-text">VOTRE MISSION</p>
+          <p class="mission-text center-text">
+            Collectez les indices qui vous permettront de reconstituer l'insulte
+            préférée du Capitaine et accéder au battle final de la muerte
+          </p>
+        </div>
+
+        <!-- Ordre de Passage -->
+        <div id="ordre" class="tab-content">
+          <h2>Ordre de Passage</h2>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Équipes</th>
+                  <th>T1</th>
+                  <th>T2</th>
+                  <th>T3</th>
+                  <th>T4</th>
+                  <th>T5</th>
+                  <th>T6</th>
+                  <th>T7</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1. Corsaire cuite</td>
+                  <td>Planche des Supplices</td>
+                  <td>Duel</td>
+                  <td>Gobe Rhum</td>
+                  <td>Code des Mers</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>La Cave des Corsaires</td>
+                </tr>
+                <tr>
+                  <td>2. Barbe sale</td>
+                  <td>Planche des Supplices</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>Jarres du Vieux Boucanier</td>
+                  <td>Gobe Rhum</td>
+                  <td>Duel</td>
+                </tr>
+                <tr>
+                  <td>3. Jambe tordue</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>Planche des Supplices</td>
+                  <td>Duel</td>
+                  <td>Gobe Rhum</td>
+                  <td>Code des Mers</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                </tr>
+                <tr>
+                  <td>4. Foie courageux</td>
+                  <td>Duel</td>
+                  <td>Planche des Supplices</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>Jarres du Vieux Boucanier</td>
+                  <td>Gobe Rhum</td>
+                </tr>
+                <tr>
+                  <td>5. Rhum dégâts</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>Planche des Supplices</td>
+                  <td>Duel</td>
+                  <td>Gobe Rhum</td>
+                  <td>Code des Mers</td>
+                  <td>L'Énigme de Jack</td>
+                </tr>
+                <tr>
+                  <td>6. Capitaine péril</td>
+                  <td>Gobe Rhum</td>
+                  <td>Duel</td>
+                  <td>Planche des Supplices</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>Jarres du Vieux Boucanier</td>
+                </tr>
+                <tr>
+                  <td>7. Pirates rie</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>Planche des Supplices</td>
+                  <td>Duel</td>
+                  <td>Gobe Rhum</td>
+                  <td>Code des Mers</td>
+                </tr>
+                <tr>
+                  <td>8. Crochets boiteux</td>
+                  <td>Jarres du Vieux Boucanier</td>
+                  <td>Gobe Rhum</td>
+                  <td>Duel</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>L'Énigme de Jack</td>
+                </tr>
+                <tr>
+                  <td>9. Radeau dinguo</td>
+                  <td>Code des Mers</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>Planche des Supplices</td>
+                  <td>Duel</td>
+                  <td>Gobe Rhum</td>
+                </tr>
+                <tr>
+                  <td>10. Pearl rare</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>Jarres du Vieux Boucanier</td>
+                  <td>Gobe Rhum</td>
+                  <td>Duel</td>
+                  <td>Planche des Supplices</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                </tr>
+                <tr>
+                  <td>11. Gueule cassée</td>
+                  <td>Gobe Rhum</td>
+                  <td>Code des Mers</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>Planche des Supplices</td>
+                  <td>Duel</td>
+                </tr>
+                <tr>
+                  <td>12. Canons déch.</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>Jarres du Vieux Boucanier</td>
+                  <td>Gobe Rhum</td>
+                  <td>Duel</td>
+                  <td>Planche des Supplices</td>
+                  <td>La Cave des Corsaires</td>
+                </tr>
+                <tr>
+                  <td>13. T'boulets</td>
+                  <td>Duel</td>
+                  <td>Gobe Rhum</td>
+                  <td>Code des Mers</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>Planche des Supplices</td>
+                </tr>
+                <tr>
+                  <td>14. Apéroquets</td>
+                  <td>La Cave des Corsaires</td>
+                  <td>L'Équilibre du Moussaillon</td>
+                  <td>L'Énigme de Jack</td>
+                  <td>Jarres du Vieux Boucanier</td>
+                  <td>Gobe Rhum</td>
+                  <td>Duel</td>
+                  <td>Planche des Supplices</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Gobe Rhum -->
+        <div id="gobe-rhum" class="tab-content">
+          <h2>🏴‍☠️ Le Gobe-Rhum des Galères</h2>
+          <h3>L'Épreuve des Gosiers de Fer</h3>
+
+          <div class="section-title">🎯 Objectif</div>
+          <p>
+            Avant chaque grande bataille, les équipages s'affrontaient dans une
+            épreuve redoutable : <strong>le Gobe Rhum</strong>. Seuls les
+            pirates les plus endurants peuvent vider la réserve du capitaine et
+            obtenir le mot secret.
+          </p>
+          <p>
+            Aujourd'hui, c'est à vous de prouver que vous avez le foie d'un
+            véritable boucanier.
+          </p>
+
+          <div class="section-title">⏱️ Comment gagner ?</div>
+          <p>Deux équipages s'affrontent dans un battle de pirates.</p>
+          <p>
+            La mission :<br />
+            👉
+            <strong
+              >Vider votre saladier de rhum le plus rapidement possible, vous
+              pouvez vous aider des verres et des pailles</strong
+            >
+          </p>
+          <p>
+            La première équipe qui termine le breuvage remporte la victoire et
+            l'indice !
+          </p>
+          <p class="arrow">➡️ Cet indice vous aidera à trouver le trésor</p>
+        </div>
+
+        <!-- Jarres du Vieux Boucanier -->
+        <div id="jarres" class="tab-content">
+          <h2>🏴‍☠️ Les Jarres du Vieux Boucanier</h2>
+          <p>
+            Le capitaine a caché un précieux secret dans les profondeurs des
+            jarres maudites. Seuls les pirates les plus courageux oseront y
+            plonger leur main pour en extraire la capsule mystérieuse...
+          </p>
+
+          <div class="section-title">🎯 Objectif</div>
+          <p>
+            Devant vous se trouvent <strong>10 jarres de boucanier</strong>,
+            devant lesquelles se place <strong>1 personne</strong>
+          </p>
+          <p>
+            Dans une jarre se cache <strong>une capsule scellée</strong>.<br />
+            À l'intérieur de cette capsule se trouve
+            <strong>un indice</strong> qui vous rapprochera un peu plus de votre
+            mission finale
+          </p>
+
+          <div class="highlight">
+            <p>
+              👉 <strong>Plonger la main dans la jarre</strong><br />
+              👉 <strong>Fouiller dans la mixture</strong><br />
+              👉 <strong>Trouver la capsule cachée</strong>
+            </p>
+          </div>
+
+          <p class="arrow">
+            ➡️ Cet indice vous aidera à compléter la mission du Capitaine
+          </p>
+        </div>
+
+        <!-- Duel -->
+        <div id="duel" class="tab-content">
+          <h2>🏴‍☠️ Duel au Pistolet : Le Rhum ou la Mort</h2>
+          <h3>L'Affrontement des Flibustiers</h3>
+
+          <p>
+            Sur les mers, lorsqu'un équipage défie un autre, il n'y a qu'une
+            seule manière de régler l'affaire :
+            <strong>un duel de pirates</strong>.
+          </p>
+          <p>
+            Deux corsaires se tiennent <strong>dos à dos</strong>, le regard
+            fixé sur l'horizon.<br />
+            À chaque pas, la tension monte...<br />
+            Puis vient l'instant fatidique où l'on se retourne pour tirer !
+          </p>
+          <p>Que le plus rapide gagne.</p>
+
+          <div class="section-title">🎯 Objectif</div>
+          <p>Repartir avec l'indice bande de moussaillons en carton !</p>
+
+          <div class="section-title">⏱️ Comment gagner ?</div>
+          <ol>
+            <li>Deux pirates (un de chaque équipe) se placent dos à dos.</li>
+            <li>Les duellistes font 5 pas en avant.</li>
+            <li>Au signal du maître du jeu :</li>
+            <ul>
+              <li>ils se retournent</li>
+              <li>ils tirent avec leur Nerf.</li>
+            </ul>
+            <li>
+              Le premier pirate qui touche son adversaire remporte le duel.
+            </li>
+          </ol>
+          <p>Les duels s'enchaînent</p>
+          <p>À la fin du jeu, l'équipe gagnante remporte l'indice</p>
+          <p class="arrow">
+            ➡️ Cet indice vous aidera à compléter la mission du Capitaine
+          </p>
+        </div>
+
+        <!-- L'Équilibre du Moussaillon -->
+        <div id="equilibre" class="tab-content">
+          <h2>🏴‍☠️ L'Équilibre du Moussaillon</h2>
+          <p>
+            Sur un navire pirate, le pont tangue sans cesse sous les vagues.<br />
+            Seuls les moussaillons les plus habiles peuvent traverser la planche
+            sans finir à l'eau...
+          </p>
+
+          <div class="section-title">🎯 Objectif</div>
+          <p>
+            Chaque pirate de l'équipe doit traverser la planche du navire en
+            faisant <strong>un aller-retour sans tomber</strong>.
+          </p>
+          <p>L'épreuve se joue <strong>en relais par équipe</strong>.</p>
+          <p>
+            Mais prenez garde !<br />
+            Avant de commencer, chaque équipage devra piocher
+            <strong>2 handicaps aléatoires</strong> dans le sac du capitaine.
+          </p>
+
+          <div class="section-title">⏱️ Comment gagner ?</div>
+          <p>
+            La première équipe qui a terminé tout son relais sans tomber à la
+            mer remporte l'épreuve.
+          </p>
+          <p>
+            À la fin du jeu, l'équipage vainqueur remporte un indice pour se
+            rapprocher du trésor du capitaine.
+          </p>
+          <p class="arrow">
+            ➡️ Cet indice vous aidera à résoudre la mission donnée par le
+            Capitaine
+          </p>
+        </div>
+
+        <!-- Planche des Supplices -->
+        <div id="planche" class="tab-content">
+          <h2>🏴‍☠️ La Planche des Supplices</h2>
+          <p>
+            Le Capitaine est d'humeur massacrante et vous a condamné au supplice
+            de la planche... mais version pirate cascadeur !
+          </p>
+
+          <div class="section-title">🎯 Objectif</div>
+          <p>
+            L'objectif ? Tenir en équilibre sur ce morceau de bois flottant
+            alors que les requins s'impatientent en bas. Ne flanchez pas, ne
+            tombez pas, et montrez à cet équipage de malfrats que vous avez le
+            pied marin le plus solide des Antilles. Qui sera le dernier pirate
+            debout ?
+          </p>
+
+          <div class="section-title">⏱️ Comment gagner ?</div>
+          <p>
+            Pour sauver votre peau, vous devrez agir en véritable escouade !
+            Formez une équipe de 3 participants. Chaque pirate passe à tour de
+            rôle sur la planche maudite face à la houle déchaînée.
+          </p>
+          <p>
+            L'équipe qui affiche le plus grand cumul de temps (addition des 3
+            chronos) sort victorieuse de l'océan !
+          </p>
+
+          <div class="section-title">💰 Le trésor</div>
+          <p>
+            À la fin de l'épreuve, l'équipage gagnant remporte un indice
+            précieux.
+          </p>
+          <p class="arrow">
+            ➡️ Cet indice est une pièce maîtresse qui vous guidera tout droit
+            vers votre mission du Capitaine !
+          </p>
+        </div>
+
+        <!-- La Cave des Corsaires -->
+        <div id="cave" class="tab-content">
+          <h2>🏴‍☠️ La Cave des Corsaires</h2>
+          <p>
+            Pour prouver qu'ils sont dignes de goûter au précieux breuvage du
+            Capitaine, les équipages devront faire preuve
+            <strong>d'adresse et de précision</strong>.
+          </p>
+
+          <div class="section-title">🎯 Objectif</div>
+          <p>
+            Les pirates doivent lancer leurs anneaux afin de
+            <strong>les faire passer autour de la bouteille du capitaine</strong
+            >.
+          </p>
+
+          <div class="section-title">⏱️ Comment gagner ?</div>
+          <p>
+            La première équipe qui réussit à placer
+            <strong>5 anneaux autour de la bouteille</strong> remporte la
+            partie.
+          </p>
+
+          <div class="section-title">💰 Le trésor</div>
+          <p>
+            À la fin du jeu, l'équipage gagnant remporte un indice qui le
+            rapproche de la mission du capitaine.
+          </p>
+        </div>
+
+        <!-- Code des Mers -->
+        <div id="code" class="tab-content">
+          <h2>🏴‍☠️ Le Code des Mers</h2>
+          <p>
+            Le vieux capitaine a laissé derrière lui
+            <strong>un message mystérieux</strong>, écrit dans le langage secret
+            des corsaires.
+          </p>
+          <p>
+            Seuls les équipages les plus rusés pourront
+            <strong>percer le code des mers</strong> et comprendre le message
+            caché.
+          </p>
+          <p>
+            Mais prenez garde... Les pirates n'écrivent jamais leurs secrets
+            clairement.
+          </p>
+
+          <div class="section-title">🎯 Objectif</div>
+          <p>
+            Déchiffrer le grand code laissé par le capitaine afin de découvrir
+            le message secret.
+          </p>
+
+          <div class="section-title">⏱️ Comment gagner ?</div>
+          <p>
+            Si l'équipage parvient à résoudre correctement le code, il remporte
+            l'épreuve.
+          </p>
+          <p>
+            S'il échoue à le déchiffrer... le secret du capitaine restera enfoui
+            dans les profondeurs des mers.
+          </p>
+          <p class="arrow">
+            ➡️ Cet indice est une pièce maîtresse qui vous guidera tout droit
+            vers votre mission du Capitaine !
+          </p>
+        </div>
+
+        <!-- L'Énigme de Jack -->
+        <div id="enigme" class="tab-content">
+          <h2>🏴‍☠️ L'Énigme de Jack</h2>
+          <p>
+            Le vieux Capitaine, renard des mers et maître des énigmes, a laissé
+            derrière lui un mystère que seuls les esprits les plus affûtés
+            pourront résoudre.
+          </p>
+
+          <div class="section-title">🎯 Objectif</div>
+          <p>En la résolvant correctement, vous découvrirez un mot secret.</p>
+          <p>
+            Ce mot est essentiel, car il permettra de compléter l'insulte
+            préférée du Capitaine et d'accéder au battle final
+          </p>
+          <p class="arrow">
+            ➡️ Cet indice est une pièce maîtresse qui vous guidera tout droit
+            vers votre mission du Capitaine !
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function openTab(evt, tabName) {
+        // Hide all tab contents
+        var tabContents = document.getElementsByClassName("tab-content");
+        for (var i = 0; i < tabContents.length; i++) {
+          tabContents[i].classList.remove("active");
+        }
+
+        // Remove active class from all tabs
+        var tabs = document.getElementsByClassName("tab");
+        for (var i = 0; i < tabs.length; i++) {
+          tabs[i].classList.remove("active");
+        }
+
+        // Show current tab and mark button as active
+        document.getElementById(tabName).classList.add("active");
+        evt.currentTarget.classList.add("active");
+
+        // Scroll to top on mobile
+        window.scrollTo(0, 0);
+      }
+    </script>
+  </body>
+</html>
